@@ -1,0 +1,12 @@
+cat <<'EOF' > .gitignore
+*.o
+*.out
+*.so
+*.pyd
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+.vscode/
+EOF
